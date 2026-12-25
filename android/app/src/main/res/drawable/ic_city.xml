@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#0A1018"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- 地台 -->
+    <path
+        android:fillColor="#12212B"
+        android:pathData="M54,44 L94,64 L54,84 L14,64 Z" />
+
+    <!-- 后排楼 -->
+    <path
+        android:fillColor="#1B5A46"
+        android:pathData="M28,58 L40,64 L40,38 L28,32 Z" />
+    <path
+        android:fillColor="#2C8768"
+        android:pathData="M40,64 L52,58 L52,32 L40,38 Z" />
+    <path
+        android:fillColor="#5FC79C"
+        android:pathData="M28,32 L40,26 L52,32 L40,38 Z" />
+
+    <!-- 右侧楼 -->
+    <path
+        android:fillColor="#243A63"
+        android:pathData="M54,58 L66,64 L66,40 L54,46 Z" />
+    <path
+        android:fillColor="#34518A"
+        android:pathData="M66,64 L78,58 L78,40 L66,46 Z" />
+    <path
+        android:fillColor="#6C8CC8"
+        android:pathData="M54,40 L66,34 L78,40 L66,46 Z" />
+
+    <!-- 前排矮楼 -->
+    <path
+        android:fillColor="#6B4E24"
+        android:pathData="M14,76 L26,82 L26,64 L14,70 Z" />
+    <path
+        android:fillColor="#8C6A33"
+        android:pathData="M26,82 L38,76 L38,64 L26,70 Z" />
+    <path
+        android:fillColor="#C9A15E"
+        android:pathData="M14,64 L26,58 L38,64 L26,70 Z" />
+
+</vector>
