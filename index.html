@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#070a10">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="Quiddre City 网页版：一块 48×48 的地，自己长出一座城。纯离线、无广告、无内购。">
+<title>Quiddre City</title>
+<link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+
+<div id="play">
+  <div id="bar">
+    <span id="title">Quiddre City</span>
+    <button id="sound" type="button">声音</button>
+  </div>
+  <div id="stage-wrap"><canvas id="stage" width="540" height="960"></canvas></div>
+</div>
+
+<script src="src/js/core.js"></script>
+<script src="src/js/city.js"></script>
+<script src="src/js/main.js"></script>
+<!-- Quiddre 版权声明 -->
+<div id="quiddre-copyright" style="position:fixed;left:0;right:0;bottom:0;z-index:9999;padding:5px 10px 6px;background:rgba(12,12,14,.78);color:#e8e8ea;font:11px/1.55 -apple-system,'Segoe UI','Microsoft YaHei',sans-serif;text-align:center;letter-spacing:.2px;pointer-events:none;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);">
+© 2026 Quiddre (LZM). All Rights Reserved. · Quiddre City 1.0<br>本软件为 Quiddre 生态系统的一部分，遵循开源协议，30年不闭源。
+</div>
+</body>
+</html>
